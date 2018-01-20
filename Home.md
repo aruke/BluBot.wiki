@@ -24,3 +24,6 @@ Close | `close` | `0x05`
 
 ## Other Configs
 1. The UUID used for RFCOMM channels is `00001101-0000-1000-8000-00805F9B34FB`. See [createRfcommSocketToServiceRecord(java.util.UUID)](https://developer.android.com/reference/android/bluetooth/BluetoothDevice.html#createRfcommSocketToServiceRecord(java.util.UUID)) for more details.
+
+## References
+1. http://blog.davidvassallo.me/2014/05/11/android-linux-raspberry-pi-bluetooth-communication/
