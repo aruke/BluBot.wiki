@@ -21,3 +21,6 @@ Close | `close` | `0x05`
 | Board | Signals |
 | ----- | ------- |
 ![Control Board](https://github.com/rajanikantdeshmukh/BluBot/blob/master/art/layout-2015-08-12-040705.png) | ![Signals](https://raw.githubusercontent.com/rajanikantdeshmukh/BluBot/master/art/ControlBoard.png)
+
+## Other Configs
+1. The UUID used for RFCOMM channels is `00001101-0000-1000-8000-00805F9B34FB`. See [createRfcommSocketToServiceRecord(java.util.UUID)](https://developer.android.com/reference/android/bluetooth/BluetoothDevice.html#createRfcommSocketToServiceRecord(java.util.UUID)) for more details.
