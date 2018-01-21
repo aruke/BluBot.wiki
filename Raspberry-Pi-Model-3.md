@@ -7,7 +7,7 @@ Open terminal and type/paste this command `sudo apt-get install bluez python-blu
 
 Then, put following code in any accessible file, say `blubot-server.py`.
 Sudo permission is needed to run this code. Run it by `sudo python blubot-server.py`.
-```
+```python
 import bluetooth as bt
 
 SERVER_MAC_ADDRESS = "B8:27:EB:2F:69:A3"
